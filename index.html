@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nadeem Abu Al-Arayes — Mobile Engineer | Flutter, KMP, Native iOS &amp; Android</title>
+
+<meta name="description" content="Nadeem Abu Al-Arayes — Computer Systems Engineer and Mobile Engineer based in Ramallah, Palestine. 6+ years building production Flutter, Kotlin Multiplatform and native iOS/Android apps with 1M+ downloads.">
+<meta name="author" content="Nadeem Abu Al-Arayes">
+<meta name="keywords" content="Nadeem Abu Al-Arayes, Mobile Engineer, Flutter Developer, Kotlin Multiplatform, KMP, Android Developer, iOS Developer, React, Laravel, Odoo, DHIS2, Ramallah, Palestine">
+<meta name="theme-color" content="#0b1220">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nadeem Abu Al-Arayes — Mobile Engineer">
+<meta property="og:description" content="6+ years building production Flutter, KMP and native mobile apps. 1M+ downloads shipped across Google Play and the App Store.">
+<meta property="og:url" content="https://nadeemabualarayes.github.io/portfolio/">
+<meta property="og:image" content="https://nadeemabualarayes.github.io/portfolio/assets/img/profile.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="canonical" href="https://nadeemabualarayes.github.io/portfolio/">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<!-- Resolve the theme before first paint so light-mode visitors never see a dark flash. -->
+<script>
+(function () {
+  try {
+    var t = localStorage.getItem('na-theme');
+    if (!t) t = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', t);
+    var m = document.querySelector('meta[name="theme-color"]');
+    if (m) m.setAttribute('content', t === 'light' ? '#f7f9fc' : '#0b1220');
+  } catch (e) { /* private mode — keep the dark default */ }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Nadeem Abu Al-Arayes",
+  "jobTitle": "Mobile Engineer",
+  "email": "mailto:nadeemabualarayes@gmail.com",
+  "telephone": "+970592899977",
+  "url": "https://nadeemabualarayes.github.io/portfolio/",
+  "address": { "@type": "PostalAddress", "addressLocality": "Ramallah", "addressCountry": "Palestine" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Birzeit University" },
+  "knowsAbout": ["Flutter", "Dart", "Kotlin Multiplatform", "Android", "iOS", "React", "Laravel", "Odoo", "DHIS2"],
+  "sameAs": ["https://www.linkedin.com/in/nadeem-abu-al-arayes-85840b1a6", "https://github.com/nadeemabualarayes"]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ========== NAV ========== -->
+<header class="nav" id="nav">
+  <div class="wrap nav__inner">
+    <a class="brand" href="#top" aria-label="Nadeem Abu Al-Arayes — home">
+      <span class="brand__mark">NA</span>
+      <span class="brand__text">Nadeem<span class="brand__dim">.dev</span></span>
+    </a>
+
+    <nav class="nav__links" id="navLinks" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#apps">Apps</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn" id="themeToggle" type="button" aria-label="Switch colour theme" title="Switch theme">
+        <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.6M12 19.4V22M2 12h2.6M19.4 12H22M4.9 4.9l1.9 1.9M17.2 17.2l1.9 1.9M19.1 4.9l-1.9 1.9M6.8 17.2l-1.9 1.9"/></svg>
+        <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.6A8.6 8.6 0 0 1 9.4 3.5a8.6 8.6 0 1 0 11.1 11.1Z"/></svg>
+      </button>
+      <a class="btn btn--sm btn--primary nav__cv" href="assets/cv/Nadeem-Abu-Al-Arayes-CV.pdf" download>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1.5"/></svg>
+        Résumé
+      </a>
+      <button class="icon-btn nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="nav__progress" id="progress"></div>
+</header>
+
+<main id="main">
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="top">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="hero__grid-bg" aria-hidden="true"></div>
+
+  <div class="wrap hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">
+        <span class="dot"></span> Available for mobile engineering work
+      </p>
+
+      <h1 class="hero__name reveal">Nadeem<br>Abu Al-Arayes</h1>
+
+      <p class="hero__role reveal">
+        <span class="grad">Mobile Engineer</span>
+        <span class="hero__sep">/</span>
+        <span class="mono">Flutter · KMP · Native iOS &amp; Android</span>
+      </p>
+
+      <p class="hero__lede reveal">
+        Computer Systems Engineer with <strong>6+ years</strong> shipping production mobile and web
+        products — from a geolocation social app with <strong>1M+ downloads</strong> to a multi-tenant
+        HRMS suite running across <strong>20+ branded storefronts</strong> on Google Play and the App Store.
+      </p>
+
+      <div class="hero__meta reveal">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg> Ramallah, Palestine</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 6.6 8.2 6 8.2-6"/></svg> nadeemabualarayes@gmail.com</span>
+      </div>
+
+      <div class="hero__cta reveal">
+        <a class="btn btn--primary" href="#contact">
+          Get in touch
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m0 0-5.5-5.5M18 12l-5.5 5.5"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="assets/cv/Nadeem-Abu-Al-Arayes-CV.pdf" download>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 17.5V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-1.5"/></svg>
+          Download CV
+        </a>
+      </div>
+
+      <ul class="hero__social reveal" aria-label="Profiles">
+        <li><a href="https://www.linkedin.com/in/nadeem-abu-al-arayes-85840b1a6" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9h4v12H3V9Zm6.5 0h3.8v1.7h.06c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.77 2.5 4.77 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.9-3.06-1.9 0-2.2 1.46-2.2 2.96V21h-4V9Z"/></svg>
+        </a></li>
+        <li><a href="https://github.com/nadeemabualarayes" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.99 1.03-2.69-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.03a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.03 2.75-1.03.55 1.38.2 2.4.1 2.65.64.7 1.03 1.6 1.03 2.69 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+        </a></li>
+        <li><a href="mailto:nadeemabualarayes@gmail.com" aria-label="Email" title="Email">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 6.6 8.2 6 8.2-6"/></svg>
+        </a></li>
+        <li><a href="tel:+970592899977" aria-label="Phone" title="Phone">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 3.8-2 1.4a12.5 12.5 0 0 0 6.2 6.2l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+        </a></li>
+      </ul>
+    </div>
+
+    <div class="hero__visual reveal">
+      <div class="photo">
+        <div class="photo__ring" aria-hidden="true"></div>
+        <img id="avatar" src="assets/img/profile.jpg" alt="Portrait of Nadeem Abu Al-Arayes" width="440" height="440">
+        <div class="photo__fallback" id="avatarFallback" aria-hidden="true">NA</div>
+        <div class="photo__badge">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.6v16.8c0 .8.9 1.3 1.5.8l11.2-8.4a1 1 0 0 0 0-1.6L5.5 2.8c-.6-.5-1.5 0-1.5.8Z"/></svg>
+          <div><strong>1M+</strong><span>downloads shipped</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- stat strip -->
+  <div class="wrap">
+    <ul class="stats reveal" aria-label="Career highlights">
+      <li><span class="stats__n" data-count="6" data-suffix="+">0</span><span class="stats__l">Years engineering</span></li>
+      <li><span class="stats__n" data-count="25" data-suffix="+">0</span><span class="stats__l">Apps published</span></li>
+      <li><span class="stats__n" data-count="1" data-suffix="M+">0</span><span class="stats__l">App downloads</span></li>
+      <li><span class="stats__n" data-count="5" data-suffix="">0</span><span class="stats__l">Companies</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">01 — About</span>
+      <h2 class="sec-title">Engineer first, platform second.</h2>
+    </header>
+
+    <div class="about">
+      <div class="about__text reveal">
+        <p class="lead">
+          I build mobile products end to end — architecture, API integration, state management,
+          store release and the long tail of maintenance that comes after launch.
+        </p>
+        <p>
+          I graduated in <strong>Computer System Engineering from Birzeit University</strong> and started
+          shipping commercially in 2020. Since then I've worked across the stack: Flutter and native
+          Kotlin/Swift on mobile, React and Laravel on web, Odoo ERP and DHIS2 on the platform side, and
+          both SQL and NoSQL data layers underneath.
+        </p>
+        <p>
+          That range is deliberate. Most of the interesting problems in mobile aren't in the UI layer —
+          they're in the contract with the backend, the offline story, and the release process. Having
+          built the other side of those contracts makes me faster on this side.
+        </p>
+        <p>
+          Right now I'm a <strong>Mobile Engineer at Ogeeks</strong>, working in native Android/iOS and
+          <strong>Kotlin Multiplatform</strong>. Previously I spent five years at Next Generation Network
+          delivering a white-labelled HRMS to more than twenty client brands across Palestine.
+        </p>
+      </div>
+
+      <aside class="about__side reveal">
+        <div class="card card--facts">
+          <h3>Quick facts</h3>
+          <dl>
+            <div><dt>Based in</dt><dd>Ramallah, Palestine</dd></div>
+            <div><dt>Current role</dt><dd>Mobile Engineer @ Ogeeks</dd></div>
+            <div><dt>Focus</dt><dd>Flutter · Kotlin Multiplatform · Native</dd></div>
+            <div><dt>Degree</dt><dd>BSc Computer System Engineering</dd></div>
+            <div><dt>Languages</dt><dd>Arabic (native) · English (professional)</dd></div>
+            <div><dt>Certification</dt><dd>DHIS2 (WHO programme)</dd></div>
+          </dl>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ========== EXPERIENCE ========== -->
+<section class="section section--alt" id="experience">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">02 — Experience</span>
+      <h2 class="sec-title">Six years, five teams, one focus.</h2>
+      <p class="sec-sub">Roles are listed most recent first. Overlapping dates reflect concurrent contract and full-time work.</p>
+    </header>
+
+    <ol class="timeline">
+      <li class="tl reveal">
+        <div class="tl__marker"><span class="tl__pulse"></span></div>
+        <div class="tl__card">
+          <div class="tl__top">
+            <div>
+              <h3 class="tl__role">Mobile Engineer</h3>
+              <p class="tl__org">Ogeeks</p>
+            </div>
+            <span class="chip chip--live">Jun 2025 — Present</span>
+          </div>
+          <ul class="tl__points">
+            <li>Building native mobile applications for Android and iOS, plus shared business logic in <strong>Kotlin Multiplatform</strong>.</li>
+            <li>Designing and consuming REST APIs; owning client-side data models, caching and error contracts.</li>
+            <li>Feature delivery across profile, media and authentication flows in a large existing codebase.</li>
+          </ul>
+          <div class="tags"><span>Kotlin</span><span>KMP</span><span>Swift</span><span>Android</span><span>iOS</span><span>REST</span></div>
+        </div>
+      </li>
+
+      <li class="tl reveal">
+        <div class="tl__marker"></div>
+        <div class="tl__card">
+          <div class="tl__top">
+            <div>
+              <h3 class="tl__role">Mobile Engineer</h3>
+              <p class="tl__org">Homyt</p>
+            </div>
+            <span class="chip">May 2023 — Jun 2025</span>
+          </div>
+          <ul class="tl__points">
+            <li>Built and maintained cross-platform <strong>Flutter</strong> applications for Android and iOS through to store release.</li>
+            <li>Integrated third-party and in-house APIs; handled auth, pagination and real-time updates.</li>
+            <li>Owned the iOS build and signing pipeline, including App Store Connect submissions.</li>
+          </ul>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>iOS</span><span>REST</span><span>App Store</span></div>
+        </div>
+      </li>
+
+      <li class="tl reveal">
+        <div class="tl__marker"></div>
+        <div class="tl__card">
+          <div class="tl__top">
+            <div>
+              <h3 class="tl__role">Software Development Engineer</h3>
+              <p class="tl__org">Next Generation Network</p>
+            </div>
+            <span class="chip">Jun 2020 — May 2025</span>
+          </div>
+          <ul class="tl__points">
+            <li>Delivered a <strong>white-labelled HRMS</strong> published as 20+ branded Android and iOS apps for restaurant, café and retail clients.</li>
+            <li>Built web applications in <strong>WordPress, React and PHP/Laravel</strong>, including customer portals and digital menus.</li>
+            <li>Implemented and customised <strong>Odoo ERP</strong> modules and integrated them with the mobile clients.</li>
+            <li>Modelled and maintained both <strong>SQL and NoSQL</strong> data layers powering the app suite.</li>
+          </ul>
+          <div class="tags"><span>Flutter</span><span>React</span><span>Laravel</span><span>WordPress</span><span>Odoo</span><span>SQL</span><span>NoSQL</span></div>
+        </div>
+      </li>
+
+      <li class="tl reveal">
+        <div class="tl__marker"></div>
+        <div class="tl__card">
+          <div class="tl__top">
+            <div>
+              <h3 class="tl__role">Mobile Engineer</h3>
+              <p class="tl__org">QuizPlus</p>
+            </div>
+            <span class="chip">Oct 2022 — Apr 2023</span>
+          </div>
+          <ul class="tl__points">
+            <li>Built the <strong>QuizPlus</strong> Flutter application for Android and iOS — quiz creation, sharing and participation.</li>
+            <li>Integrated the content and scoring APIs and tuned list performance for large question sets.</li>
+          </ul>
+          <div class="tags"><span>Flutter</span><span>Dart</span><span>REST</span></div>
+        </div>
+      </li>
+
+      <li class="tl reveal">
+        <div class="tl__marker"></div>
+        <div class="tl__card">
+          <div class="tl__top">
+            <div>
+              <h3 class="tl__role">IT Programmer</h3>
+              <p class="tl__org">Palestinian National Institute of Public Health <span class="tl__note">— a World Health Organization programme</span></p>
+            </div>
+            <span class="chip">Jan 2021 — Oct 2022</span>
+          </div>
+          <ul class="tl__points">
+            <li>Built health-information applications on the <strong>DHIS2</strong> platform and provided technical support to programme users.</li>
+            <li>Earned the official <strong>DHIS2 certification</strong>.</li>
+            <li>Handled data entry, validation and analysis, and produced the reporting outputs used by the programme.</li>
+          </ul>
+          <div class="tags"><span>DHIS2</span><span>Data analysis</span><span>Reporting</span><span>WHO</span></div>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== PROJECTS ========== -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">03 — Selected work</span>
+      <h2 class="sec-title">Products I helped ship.</h2>
+      <p class="sec-sub">Live on Google Play and the App Store.</p>
+    </header>
+
+    <div class="projects">
+
+      <article class="proj proj--feature reveal">
+        <div class="proj__glow" aria-hidden="true"></div>
+        <div class="proj__head">
+          <div class="proj__icon" style="--c1:#FF3B5C;--c2:#8B1E3F">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+          </div>
+          <div>
+            <h3 class="proj__title">Redz</h3>
+            <p class="proj__type">Flutter · Android &amp; iOS · Social</p>
+          </div>
+          <span class="badge badge--gold">1M+ downloads</span>
+        </div>
+        <p class="proj__desc">
+          A social platform built around <strong>geolocation-based content delivery</strong> — what you see
+          is driven by where you are. Redz scaled past a million downloads in a short window and holds top
+          ratings on both the App Store and Google Play.
+        </p>
+        <div class="tags"><span>Flutter</span><span>Geolocation</span><span>Media feed</span><span>Push</span><span>Scale</span></div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__head">
+          <div class="proj__icon" style="--c1:#31C48D;--c2:#0E7A5A">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
+          </div>
+          <div>
+            <h3 class="proj__title">ActHub</h3>
+            <p class="proj__type">Flutter · Android &amp; iOS · Marketplace</p>
+          </div>
+        </div>
+        <p class="proj__desc">
+          A tourism-activity marketplace. Verified suppliers publish profiles with documents, photos,
+          service descriptions and contact details; travellers browse, view and book activities.
+          Includes an approval workflow and per-listing view analytics.
+        </p>
+        <div class="tags"><span>Flutter</span><span>Marketplace</span><span>Moderation</span><span>Analytics</span></div>
+        <div class="proj__links">
+          <a class="store" href="https://play.google.com/store/apps/details?id=ps.ngn.acthub" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M3.6 2.3 13.9 12 3.6 21.7a1.6 1.6 0 0 1-.6-1.3V3.6c0-.5.2-1 .6-1.3Zm11.6 8.3 2.9-2.7 3.4 2c.9.5.9 1.7 0 2.2l-3.4 2-2.9-2.7 1.4-.4-1.4-.4ZM5.2 1.6l10.5 6.1-2.6 2.5L5.2 1.6Zm0 20.8 7.9-8.6 2.6 2.5-10.5 6.1Z"/></svg>
+            Google Play
+          </a>
+          <span class="store store--flat">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.8 2.2 1.1 0 1.6-.7 2.9-.7s1.7.7 2.9.7c1.2 0 2-1.1 2.7-2.2.9-1.2 1.2-2.4 1.2-2.5 0 0-2.3-.9-2.3-3.6ZM14.2 5.9c.6-.7 1-1.7.9-2.7-.9 0-2 .6-2.6 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 2-.5 2.6-1.2Z"/></svg>
+            App Store
+          </span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__head">
+          <div class="proj__icon" style="--c1:#7C5CFF;--c2:#3A2A99">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.3 2.4c-.6.2-.9.7-.9 1.3v.5"/><circle cx="12" cy="17" r="1" class="fill"/></svg>
+          </div>
+          <div>
+            <h3 class="proj__title">QuizPlus</h3>
+            <p class="proj__type">Flutter · Android &amp; iOS · EdTech</p>
+          </div>
+        </div>
+        <p class="proj__desc">
+          A quiz platform where users create, share and take quizzes across any topic. Built the mobile
+          client end to end — authoring flow, timed sessions, scoring and social sharing.
+        </p>
+        <div class="tags"><span>Flutter</span><span>EdTech</span><span>Realtime scoring</span></div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__head">
+          <div class="proj__icon" style="--c1:#38BDF8;--c2:#0C5A87">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19.5c0-3 2.5-5 5.5-5s5.5 2 5.5 5"/><path d="M16.5 7.5h4M16.5 11h4M16.5 14.5h2.5"/></svg>
+          </div>
+          <div>
+            <h3 class="proj__title">HR Suite (HRMS)</h3>
+            <p class="proj__type">Flutter · Android &amp; iOS · Enterprise</p>
+          </div>
+          <span class="badge">20+ brands</span>
+        </div>
+        <p class="proj__desc">
+          A complete HR management system delivered as a white-labelled mobile product: employee records,
+          attendance, timesheets, leave requests and approvals — with paired <strong>Admin</strong> and
+          <strong>Employee</strong> builds published per client brand.
+        </p>
+        <div class="tags"><span>Flutter</span><span>White-label</span><span>Odoo</span><span>Multi-tenant</span><span>CI release</span></div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__head">
+          <div class="proj__icon" style="--c1:#F59E0B;--c2:#92400E">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 12h8M12 8v8"/></svg>
+          </div>
+          <div>
+            <h3 class="proj__title">Wintoo</h3>
+            <p class="proj__type">Mobile · Android &amp; iOS</p>
+          </div>
+        </div>
+        <p class="proj__desc">
+          Consumer mobile application built and released to Google Play and the App Store, covering
+          the full delivery cycle from API integration through store submission.
+        </p>
+        <div class="tags"><span>Mobile</span><span>REST</span><span>Store release</span></div>
+        <div class="proj__links">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.wintoo.app" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M3.6 2.3 13.9 12 3.6 21.7a1.6 1.6 0 0 1-.6-1.3V3.6c0-.5.2-1 .6-1.3Zm11.6 8.3 2.9-2.7 3.4 2c.9.5.9 1.7 0 2.2l-3.4 2-2.9-2.7 1.4-.4-1.4-.4ZM5.2 1.6l10.5 6.1-2.6 2.5L5.2 1.6Zm0 20.8 7.9-8.6 2.6 2.5-10.5 6.1Z"/></svg>
+            Google Play
+          </a>
+          <span class="store store--flat">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.8 2.2 1.1 0 1.6-.7 2.9-.7s1.7.7 2.9.7c1.2 0 2-1.1 2.7-2.2.9-1.2 1.2-2.4 1.2-2.5 0 0-2.3-.9-2.3-3.6ZM14.2 5.9c.6-.7 1-1.7.9-2.7-.9 0-2 .6-2.6 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 2-.5 2.6-1.2Z"/></svg>
+            App Store
+          </span>
+        </div>
+      </article>
+
+      <article class="proj reveal">
+        <div class="proj__head">
+          <div class="proj__icon" style="--c1:#E11D48;--c2:#7F1029">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h7v13H4zM13 5.5h7v13h-7z"/><path d="M8.8 9.5v5M16.8 9.5v5"/></svg>
+          </div>
+          <div>
+            <h3 class="proj__title">Abwab</h3>
+            <p class="proj__type">Mobile · Android &amp; iOS</p>
+          </div>
+        </div>
+        <p class="proj__desc">
+          Mobile application built for Arqawi and published on both stores — API-driven content,
+          Arabic-first UI with full RTL layout support.
+        </p>
+        <div class="tags"><span>Mobile</span><span>RTL / Arabic</span><span>REST</span></div>
+        <div class="proj__links">
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.arqawi.abwab" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M3.6 2.3 13.9 12 3.6 21.7a1.6 1.6 0 0 1-.6-1.3V3.6c0-.5.2-1 .6-1.3Zm11.6 8.3 2.9-2.7 3.4 2c.9.5.9 1.7 0 2.2l-3.4 2-2.9-2.7 1.4-.4-1.4-.4ZM5.2 1.6l10.5 6.1-2.6 2.5L5.2 1.6Zm0 20.8 7.9-8.6 2.6 2.5-10.5 6.1Z"/></svg>
+            Google Play
+          </a>
+          <span class="store store--flat">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.8 2.2 1.1 0 1.6-.7 2.9-.7s1.7.7 2.9.7c1.2 0 2-1.1 2.7-2.2.9-1.2 1.2-2.4 1.2-2.5 0 0-2.3-.9-2.3-3.6ZM14.2 5.9c.6-.7 1-1.7.9-2.7-.9 0-2 .6-2.6 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 2-.5 2.6-1.2Z"/></svg>
+            App Store
+          </span>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ========== APP PORTFOLIO GRID ========== -->
+<section class="section section--alt" id="apps">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">04 — Published portfolio</span>
+      <h2 class="sec-title">The white-label suite.</h2>
+      <p class="sec-sub">
+        Every tile below is a live app I built and released under the NGDevelopment publisher account —
+        a shared HRMS and portal codebase, themed and shipped per client brand with separate
+        <strong>Admin</strong> and <strong>Employee</strong> builds on Google Play and the App Store.
+      </p>
+    </header>
+
+    <div class="filters reveal" role="group" aria-label="Filter published apps">
+      <button class="filter is-active" data-filter="all" type="button" aria-pressed="true">All <span>23</span></button>
+      <button class="filter" data-filter="hr" type="button" aria-pressed="false">HR / HRMS <span>20</span></button>
+      <button class="filter" data-filter="admin" type="button" aria-pressed="false">Admin builds <span>7</span></button>
+      <button class="filter" data-filter="user" type="button" aria-pressed="false">Employee builds <span>8</span></button>
+      <button class="filter" data-filter="other" type="button" aria-pressed="false">Portals &amp; menus <span>3</span></button>
+    </div>
+
+    <ul class="apps" id="appGrid">
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#C87941">CL</span><div><h3>Coffee Lab</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#C87941">CL</span><div><h3>Coffee Lab</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#F2C200;--f:#111">90</span><div><h3>90's Burger</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#F2C200;--f:#111">90</span><div><h3>90's Burger</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#B4004E">NG</span><div><h3>NGN</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#B4004E">NG</span><div><h3>NGN</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#1C1C1C">BW</span><div><h3>BlackWok</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#1C1C1C">BW</span><div><h3>BlackWok</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#D0021B">OB</span><div><h3>Orgada Burgers</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#D0021B">OB</span><div><h3>Orgada Burgers</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#1C5A7A">AK</span><div><h3>Al-Aker</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#1C5A7A">AK</span><div><h3>Al-Aker</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr admin"><span class="app__tile" style="--b:#D9B44A;--f:#111">JC</span><div><h3>Jasmine Café</h3><p>Admin HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#8A6D2F">JC</span><div><h3>Jasmine Café</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr user"><span class="app__tile" style="--b:#2B2B2B">VA</span><div><h3>Vanilla Cake &amp; Coffee</h3><p>Employee HR</p></div></li>
+      <li class="app reveal" data-cat="hr"><span class="app__tile" style="--b:#000000">VA</span><div><h3>Vanilla</h3><p>HR</p></div></li>
+      <li class="app reveal" data-cat="hr"><span class="app__tile" style="--b:#D32027">FA</span><div><h3>Farouj Abu Al Abd</h3><p>HR</p></div></li>
+      <li class="app reveal" data-cat="hr"><span class="app__tile" style="--b:#B8860B">MZ</span><div><h3>Mizerawi Money Exchange</h3><p>HR</p></div></li>
+      <li class="app reveal" data-cat="hr"><span class="app__tile" style="--b:#4A9FE0">HR</span><div><h3>HR System</h3><p>Core platform</p></div></li>
+      <li class="app reveal" data-cat="hr"><span class="app__tile" style="--b:#FF5722">HM</span><div><h3>HRM System</h3><p>Core platform</p></div></li>
+      <li class="app reveal" data-cat="other"><span class="app__tile" style="--b:#B99B90">LC</span><div><h3>Le Café Paris</h3><p>Customer portal</p></div></li>
+      <li class="app reveal" data-cat="other"><span class="app__tile" style="--b:#1C1C1C">BW</span><div><h3>Black Wok</h3><p>Digital menu</p></div></li>
+      <li class="app reveal" data-cat="other"><span class="app__tile" style="--b:#E85D24">PP</span><div><h3>Pal PC Maintenance</h3><p>Service app</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== SKILLS ========== -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <header class="sec-head reveal">
+      <span class="sec-kicker">05 — Capabilities</span>
+      <h2 class="sec-title">What I work with.</h2>
+    </header>
+
+    <div class="skills">
+      <div class="card skill reveal">
+        <div class="skill__ico" style="--c1:#38BDF8;--c2:#0C5A87"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg></div>
+        <h3>Mobile</h3>
+        <ul>
+          <li>Flutter &amp; Dart</li>
+          <li>Kotlin Multiplatform (KMP)</li>
+          <li>Native Android — Kotlin / Java</li>
+          <li>Native iOS — Swift</li>
+          <li>Play Console &amp; App Store Connect</li>
+          <li>Offline-first &amp; RTL / localisation</li>
+        </ul>
+      </div>
+
+      <div class="card skill reveal">
+        <div class="skill__ico" style="--c1:#31C48D;--c2:#0E7A5A"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3.2 9.5h17.6M3.2 14.5h17.6M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg></div>
+        <h3>Web</h3>
+        <ul>
+          <li>React</li>
+          <li>PHP / Laravel</li>
+          <li>WordPress (custom themes)</li>
+          <li>HTML, CSS, JavaScript</li>
+          <li>Responsive &amp; accessible UI</li>
+        </ul>
+      </div>
+
+      <div class="card skill reveal">
+        <div class="skill__ico" style="--c1:#7C5CFF;--c2:#3A2A99"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="6" rx="7.5" ry="3"/><path d="M4.5 6v12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3V6"/><path d="M4.5 12c0 1.7 3.4 3 7.5 3s7.5-1.3 7.5-3"/></svg></div>
+        <h3>Backend &amp; data</h3>
+        <ul>
+          <li>REST API design &amp; integration</li>
+          <li>SQL — MySQL, PostgreSQL</li>
+          <li>NoSQL — Firebase, document stores</li>
+          <li>Authentication &amp; role-based access</li>
+          <li>Data modelling &amp; migrations</li>
+        </ul>
+      </div>
+
+      <div class="card skill reveal">
+        <div class="skill__ico" style="--c1:#F59E0B;--c2:#92400E"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17M3.5 12h17M3.5 17.5h17"/><circle cx="8" cy="6.5" r="1.8" class="fill"/><circle cx="15" cy="12" r="1.8" class="fill"/><circle cx="10" cy="17.5" r="1.8" class="fill"/></svg></div>
+        <h3>Platforms &amp; systems</h3>
+        <ul>
+          <li>Odoo ERP — modules &amp; integration</li>
+          <li>DHIS2 — certified, WHO programme</li>
+          <li>Git &amp; code review workflows</li>
+          <li>White-label / multi-tenant release</li>
+        </ul>
+      </div>
+
+      <div class="card skill reveal">
+        <div class="skill__ico" style="--c1:#E11D48;--c2:#7F1029"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8.5 8.5-4 3.5 4 3.5M15.5 8.5l4 3.5-4 3.5M13.5 5l-3 14"/></svg></div>
+        <h3>Languages</h3>
+        <ul>
+          <li>Dart</li>
+          <li>Kotlin</li>
+          <li>Java</li>
+          <li>Swift</li>
+          <li>Python</li>
+          <li>C</li>
+          <li>PHP</li>
+          <li>JavaScript</li>
+          <li>SQL</li>
+        </ul>
+      </div>
+
+      <div class="card skill reveal">
+        <div class="skill__ico" style="--c1:#14B8A6;--c2:#0F5F58"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9.5" r="2.3"/><path d="M3.5 19c0-2.8 2.4-4.7 5.5-4.7s5.5 1.9 5.5 4.7M16 14.6c2.6.2 4.5 1.9 4.5 4.4"/></svg></div>
+        <h3>Working style</h3>
+        <ul>
+          <li>Project management</li>
+          <li>Cross-team collaboration</li>
+          <li>Problem solving under constraints</li>
+          <li>Clear written communication</li>
+          <li>Self-managed remote delivery</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- education -->
+    <div class="edu reveal">
+      <div class="edu__cap">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4 2.5 8.5 12 13l9.5-4.5L12 4Z"/><path d="M6.5 10.8V16c0 1.7 2.5 3 5.5 3s5.5-1.3 5.5-3v-5.2M21.5 8.5v5.5"/></svg>
+      </div>
+      <div class="edu__body">
+        <span class="sec-kicker">Education</span>
+        <h3>BSc, Computer System Engineering</h3>
+        <p>Birzeit University · Ramallah, Palestine</p>
+      </div>
+      <span class="chip">Sep 2015 — May 2020</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CONTACT ========== -->
+<section class="section section--contact" id="contact">
+  <div class="wrap">
+    <div class="cta reveal">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <span class="sec-kicker">06 — Contact</span>
+      <h2 class="cta__title">Have something to build?</h2>
+      <p class="cta__sub">
+        Open to mobile engineering roles and contract work — Flutter, Kotlin Multiplatform,
+        and native Android/iOS. Remote or Ramallah-based.
+      </p>
+
+      <div class="cta__row">
+        <a class="btn btn--primary btn--lg" href="mailto:nadeemabualarayes@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.8 6.6 8.2 6 8.2-6"/></svg>
+          nadeemabualarayes@gmail.com
+        </a>
+        <a class="btn btn--ghost btn--lg" href="tel:+970592899977">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h3l1.5 3.8-2 1.4a12.5 12.5 0 0 0 6.2 6.2l1.4-2 3.8 1.5v3a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z"/></svg>
+          +970 59 289 9977
+        </a>
+      </div>
+
+      <div class="cta__links">
+        <a href="https://www.linkedin.com/in/nadeem-abu-al-arayes-85840b1a6" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/nadeemabualarayes" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="assets/cv/Nadeem-Abu-Al-Arayes-CV.pdf" download>Download CV ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <p>© <span id="year">2026</span> Nadeem Abu Al-Arayes · Ramallah, Palestine</p>
+    <p class="mono footer__built">Built with plain HTML, CSS &amp; JavaScript. No frameworks.</p>
+  </div>
+</footer>
+
+<a class="to-top" id="toTop" href="#top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6"/></svg>
+</a>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

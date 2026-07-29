@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nadeemabualarayes.github.io/portfolio/sitemap.xml
