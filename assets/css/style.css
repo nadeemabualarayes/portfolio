@@ -174,7 +174,9 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
 :root[data-theme="light"] .i-sun  { display: none; }
 :root[data-theme="light"] .i-moon { display: block; }
 
-.nav__burger { display: none; flex-direction: column; gap: 4px; padding: 0; }
+/* switching .icon-btn's grid to flex drops its place-items centring on the main
+   axis — justify-content restores it, or the bars sit at the top of the button */
+.nav__burger { display: none; flex-direction: column; justify-content: center; gap: 4px; padding: 0; }
 .nav__burger span {
   width: 17px; height: 1.8px; border-radius: 2px; background: currentColor;
   transition: transform .3s var(--ease), opacity .2s;
