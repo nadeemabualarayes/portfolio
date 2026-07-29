@@ -683,9 +683,8 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
 
 /* ---------- footer ---------- */
 .footer { border-top: 1px solid var(--line); background: var(--bg-2); padding: 1.8rem 0; }
-.footer__inner { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; justify-content: space-between; align-items: center; }
+.footer__inner { display: flex; flex-wrap: wrap; gap: .6rem 1.5rem; justify-content: center; align-items: center; }
 .footer p { margin: 0; font-size: .82rem; color: var(--text-3); }
-.footer__built { opacity: .75; }
 
 /* ---------- back to top ---------- */
 .to-top {
