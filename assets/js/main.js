@@ -73,6 +73,17 @@
     document.addEventListener('keydown', function (e) {
       if (e.key === 'Escape') closeMenu();
     });
+    // tapping anywhere outside the panel dismisses it
+    document.addEventListener('click', function (e) {
+      if (!links.classList.contains('is-open')) return;
+      if (links.contains(e.target) || burger.contains(e.target)) return;
+      closeMenu();
+    });
+    // rotating or resizing back to the desktop layout must not leave it "open"
+    var wide = window.matchMedia('(min-width: 821px)');
+    var onWide = function (e) { if (e.matches) closeMenu(); };
+    if (wide.addEventListener) wide.addEventListener('change', onWide);
+    else if (wide.addListener) wide.addListener(onWide);
   }
 
   /* ---------- sticky nav, scroll progress, back-to-top ---------- */

@@ -242,6 +242,9 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
   display: grid; grid-template-columns: 1.25fr .85fr; gap: clamp(2rem, 5vw, 4.5rem);
   align-items: center; padding-bottom: 3.5rem;
 }
+/* grid items default to min-width:auto — a long word would otherwise stretch
+   the column past the viewport instead of wrapping */
+.hero__copy, .hero__visual { min-width: 0; }
 
 .eyebrow {
   display: inline-flex; align-items: center; gap: .55rem;
@@ -261,8 +264,9 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
 }
 
 .hero__name {
-  font-size: clamp(2.6rem, 6.6vw, 4.6rem);
+  font-size: clamp(2.4rem, 6.6vw, 4.6rem);
   letter-spacing: -.045em; margin-bottom: 1rem;
+  overflow-wrap: break-word;
 }
 
 .hero__role {
@@ -474,7 +478,9 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
 }
 
 /* ---------- projects ---------- */
-.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 1.3rem; }
+/* min() on the track floor: below ~360px the raw 330px minimum would keep the
+   track wider than the container and push cards outside the viewport. */
+.projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(330px, 100%), 1fr)); gap: 1.3rem; }
 
 .proj {
   position: relative; overflow: hidden;
@@ -553,7 +559,7 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
 }
 .filter.is-active span { background: color-mix(in srgb, var(--accent) 20%, transparent); color: var(--accent); }
 
-.apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: .8rem; }
+.apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(220px, 100%), 1fr)); gap: .8rem; }
 
 .app {
   display: flex; align-items: center; gap: .85rem;
@@ -576,7 +582,7 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
 .app p { margin: .1rem 0 0; font-family: var(--mono); font-size: .68rem; color: var(--text-3); }
 
 /* ---------- skills ---------- */
-.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.2rem; margin-bottom: 2.5rem; }
+.skills { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 1.2rem; margin-bottom: 2.5rem; }
 .skill:hover { border-color: var(--line-2); transform: translateY(-4px); box-shadow: var(--shadow); }
 .skill__ico {
   width: 42px; height: 42px; padding: 10px; border-radius: 12px; margin-bottom: 1rem;
@@ -719,6 +725,8 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
     background: color-mix(in srgb, var(--bg) 97%, transparent);
     backdrop-filter: blur(18px);
     border-bottom: 1px solid var(--line);
+    /* the panel is fixed, so a short (landscape) viewport must scroll it */
+    max-height: calc(100dvh - 68px); overflow-y: auto;
     transform: translateY(-12px); opacity: 0; visibility: hidden;
     transition: all .28s var(--ease);
   }
@@ -727,12 +735,26 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
   .nav__links a.is-active::after { display: none; }
   .nav__burger { display: flex; }
   .nav__cv { display: none; }
+  /* .nav__links carries the margin-left:auto that pushes the actions right, but
+     here it is position:fixed and out of flow — so the actions need their own. */
+  .nav__actions { margin-left: auto; }
   .stats { grid-template-columns: repeat(2, 1fr); }
+
+  /* the portrait is centred above the copy, so centre the copy to match */
+  .hero__inner { text-align: center; }
+  .hero__role,
+  .hero__meta,
+  .hero__cta,
+  .hero__social { justify-content: center; }
+  .hero__lede { margin-inline: auto; }
 }
 
 @media (max-width: 560px) {
   .wrap { width: min(var(--wrap), 100% - 1.8rem); }
   .hero__cta .btn { flex: 1 1 100%; justify-content: center; }
+  /* comfortable tap targets for the small interactive pills */
+  .store, .filter { min-height: 42px; }
+  .to-top { right: .9rem; bottom: .9rem; }
   .timeline { padding-left: 1.6rem; }
   .tl__marker { left: -1.6rem; width: 13px; height: 13px; }
   .timeline::before { left: 5.5px; }
@@ -742,6 +764,8 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
   .channel__v { font-size: .86rem; }
   .apps { grid-template-columns: 1fr; }
   .footer__inner { flex-direction: column; text-align: center; }
+  /* clear the fixed back-to-top button, which otherwise sits on the last line */
+  .footer { padding-bottom: 4.5rem; }
 }
 
 /* ============================================================
