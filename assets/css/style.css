@@ -177,8 +177,13 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
 /* switching .icon-btn's grid to flex drops its place-items centring on the main
    axis — justify-content restores it, or the bars sit at the top of the button */
 .nav__burger { display: none; flex-direction: column; justify-content: center; gap: 4px; padding: 0; }
+/* Matched to the sibling SVG icons: they sit in an 18px content box with a
+   24-unit viewBox, so stroke-width 1.7 lands at 1.7 * (18/24) = 1.28px, and the
+   sun glyph spans ~15px. The 4.5px gap keeps the bar pitch at 5.8px, which is
+   what the open-state translateY values below rotate around. */
+.nav__burger { gap: 4.5px; }
 .nav__burger span {
-  width: 17px; height: 1.8px; border-radius: 2px; background: currentColor;
+  width: 15px; height: 1.3px; border-radius: 2px; background: currentColor;
   transition: transform .3s var(--ease), opacity .2s;
 }
 .nav__burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(5.8px) rotate(45deg); }
