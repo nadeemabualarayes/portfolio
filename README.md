@@ -54,10 +54,6 @@ adding new motion.
 
 ## Outstanding
 
-- `assets/img/profile.jpg` — the hero portrait is referenced but not yet added. Until it
-  exists the page falls back to an "NA" monogram automatically, so nothing breaks. Drop in
-  a square image (800×800 or larger) to enable it. The same file is the Open Graph preview,
-  so link previews on LinkedIn/WhatsApp stay blank until it lands.
 - ActHub has no App Store link yet — its card still shows a greyed-out placeholder. Every
   other store button on the page is live.
 - Two apps on the Next Generation Networks publisher account, **Mashaa** and **Tala Shoes**,
