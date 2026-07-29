@@ -382,6 +382,7 @@ svg .fill, svg.fill { fill: currentColor; stroke: none; }
 .sec-title { font-size: clamp(1.8rem, 4.2vw, 2.8rem); letter-spacing: -.038em; margin-bottom: .8rem; }
 .sec-sub { color: var(--text-2); font-size: 1rem; margin: 0; }
 .sec-sub strong { color: var(--text); font-weight: 600; }
+.sec-head__links { margin-top: 1.1rem; }
 
 .card {
   background: var(--surface); border: 1px solid var(--line);
