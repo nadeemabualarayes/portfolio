@@ -56,5 +56,5 @@ adding new motion.
 
 - ActHub has no App Store link yet — its card still shows a greyed-out placeholder. Every
   other store button on the page is live.
-- **Mashaa**, **Tala Shoes** and **Le Café Paris** are left out of the published-apps grid on
+- **Mashaa**, **Tala Shoes**, **Le Café Paris** and **Al-Aker** are left out of the published-apps grid on
   purpose. Do not add them back.
