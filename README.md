@@ -56,6 +56,5 @@ adding new motion.
 
 - ActHub has no App Store link yet — its card still shows a greyed-out placeholder. Every
   other store button on the page is live.
-- Two apps on the Next Generation Networks publisher account, **Mashaa** and **Tala Shoes**,
-  are not in the published-apps grid. Add them as `<li>` tiles if they belong there, and
-  bump the filter counts to match.
+- **Mashaa**, **Tala Shoes** and **Le Café Paris** are left out of the published-apps grid on
+  purpose. Do not add them back.
