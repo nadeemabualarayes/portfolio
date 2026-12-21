@@ -24,7 +24,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <!-- Bump ?v= whenever style.css or main.js changes, so browsers holding a cached
      copy fetch the new file instead of rendering an old layout. -->
-<link rel="stylesheet" href="assets/css/style.css?v=2">
+<link rel="stylesheet" href="assets/css/style.css?v=3">
 
 <!-- Resolve the theme before first paint so light-mode visitors never see a dark flash. -->
 <script>
@@ -169,7 +169,7 @@
   <div class="wrap">
     <ul class="stats reveal" aria-label="Career highlights">
       <li><span class="stats__n" data-count="6" data-suffix="+">0</span><span class="stats__l">Years engineering</span></li>
-      <li><span class="stats__n" data-count="25" data-suffix="+">0</span><span class="stats__l">Apps published</span></li>
+      <li><span class="stats__n" data-count="30" data-suffix="+">0</span><span class="stats__l">Apps published</span></li>
       <li><span class="stats__n" data-count="1" data-suffix="M+">0</span><span class="stats__l">App downloads</span></li>
       <li><span class="stats__n" data-count="5" data-suffix="">0</span><span class="stats__l">Companies</span></li>
     </ul>
@@ -351,9 +351,7 @@
       <article class="proj proj--feature reveal">
         <div class="proj__glow" aria-hidden="true"></div>
         <div class="proj__head">
-          <div class="proj__icon" style="--c1:#FF3B5C;--c2:#8B1E3F">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg>
-          </div>
+          <img class="proj__icon proj__icon--img" src="assets/img/apps/redz.webp" alt="Redz icon" width="46" height="46" loading="lazy">
           <div>
             <h3 class="proj__title">Redz</h3>
             <p class="proj__type">Flutter · Android &amp; iOS · Social</p>
@@ -373,12 +371,40 @@
           </a>
         </div>
       </article>
+      <article class="proj reveal">
+        <div class="proj__head">
+          <img class="proj__icon proj__icon--img" src="assets/img/apps/dawamap.webp" alt="DawaMap icon" width="46" height="46" loading="lazy">
+          <div>
+            <h3 class="proj__title">DawaMap</h3>
+            <p class="proj__type">Flutter · FastAPI · React · Health</p>
+          </div>
+          <span class="badge">Own product</span>
+        </div>
+        <p class="proj__desc">
+          My own product, <strong>built solo from scratch</strong>: patients find the nearest open pharmacy,
+          send a prescription, choose pickup or delivery, and chat live with the pharmacist. I built the
+          Flutter app, the FastAPI backend, and the React pharmacy portal and admin dashboard.
+        </p>
+        <div class="tags"><span>Flutter</span><span>FastAPI</span><span>PostgreSQL</span><span>React</span><span>WebSockets</span><span>Mapbox</span></div>
+        <div class="proj__links">
+          <a class="store" href="https://dawamap.com" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>
+            dawamap.com
+          </a>
+          <a class="store" href="https://play.google.com/store/apps/details?id=com.dawa.map" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M3.6 2.3 13.9 12 3.6 21.7a1.6 1.6 0 0 1-.6-1.3V3.6c0-.5.2-1 .6-1.3Zm11.6 8.3 2.9-2.7 3.4 2c.9.5.9 1.7 0 2.2l-3.4 2-2.9-2.7 1.4-.4-1.4-.4ZM5.2 1.6l10.5 6.1-2.6 2.5L5.2 1.6Zm0 20.8 7.9-8.6 2.6 2.5-10.5 6.1Z"/></svg>
+            Google Play
+          </a>
+          <a class="store" href="https://apps.apple.com/us/app/dawamap/id6814081539" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" class="fill" aria-hidden="true"><path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-2.9-.8-1.5 0-2.9.9-3.7 2.2-1.6 2.7-.4 6.8 1.1 9 .8 1.1 1.7 2.3 2.8 2.2 1.1 0 1.6-.7 2.9-.7s1.7.7 2.9.7c1.2 0 2-1.1 2.7-2.2.9-1.2 1.2-2.4 1.2-2.5 0 0-2.3-.9-2.3-3.6ZM14.2 5.9c.6-.7 1-1.7.9-2.7-.9 0-2 .6-2.6 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 2-.5 2.6-1.2Z"/></svg>
+            App Store
+          </a>
+        </div>
+      </article>
 
       <article class="proj reveal">
         <div class="proj__head">
-          <div class="proj__icon" style="--c1:#31C48D;--c2:#0E7A5A">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg>
-          </div>
+          <img class="proj__icon proj__icon--img" src="assets/img/apps/acthub.webp" alt="ActHub icon" width="46" height="46" loading="lazy">
           <div>
             <h3 class="proj__title">ActHub</h3>
             <p class="proj__type">Flutter · Android &amp; iOS · Marketplace</p>
@@ -404,9 +430,7 @@
 
       <article class="proj reveal">
         <div class="proj__head">
-          <div class="proj__icon" style="--c1:#7C5CFF;--c2:#3A2A99">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.3a2.5 2.5 0 1 1 3.3 2.4c-.6.2-.9.7-.9 1.3v.5"/><circle cx="12" cy="17" r="1" class="fill"/></svg>
-          </div>
+          <img class="proj__icon proj__icon--img" src="assets/img/apps/quizplus.webp" alt="QuizPlus icon" width="46" height="46" loading="lazy">
           <div>
             <h3 class="proj__title">QuizPlus</h3>
             <p class="proj__type">Flutter · Android &amp; iOS · EdTech</p>
@@ -452,9 +476,7 @@
 
       <article class="proj reveal">
         <div class="proj__head">
-          <div class="proj__icon" style="--c1:#F59E0B;--c2:#92400E">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 12h8M12 8v8"/></svg>
-          </div>
+          <img class="proj__icon proj__icon--img" src="assets/img/apps/wintoo.webp" alt="Wintoo icon" width="46" height="46" loading="lazy">
           <div>
             <h3 class="proj__title">Wintoo</h3>
             <p class="proj__type">Mobile · Android &amp; iOS</p>
@@ -479,9 +501,7 @@
 
       <article class="proj reveal">
         <div class="proj__head">
-          <div class="proj__icon" style="--c1:#E11D48;--c2:#7F1029">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5h7v13H4zM13 5.5h7v13h-7z"/><path d="M8.8 9.5v5M16.8 9.5v5"/></svg>
-          </div>
+          <img class="proj__icon proj__icon--img" src="assets/img/apps/abwab.webp" alt="Abwab icon" width="46" height="46" loading="lazy">
           <div>
             <h3 class="proj__title">Abwab</h3>
             <p class="proj__type">Mobile · Android &amp; iOS</p>
