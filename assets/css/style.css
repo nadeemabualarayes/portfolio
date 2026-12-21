@@ -585,6 +585,15 @@ a.store:hover { color: var(--accent); border-color: var(--accent); transform: tr
   border: 1px solid rgba(255,255,255,.12);
   box-shadow: 0 6px 16px -8px var(--b);
 }
+.app--link { padding: 0; }
+.app__link {
+  flex: 1; min-width: 0; display: flex; align-items: center; gap: .85rem;
+  padding: .85rem 1rem; border-radius: inherit; color: inherit; text-decoration: none;
+}
+.app__link:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.app__tile--img { object-fit: cover; background: #fff; border: 1px solid var(--line-2); box-shadow: 0 6px 16px -10px rgba(0,0,0,.45); }
+.app__go { margin-inline-start: auto; align-self: flex-start; font-size: .8rem; color: var(--text-3); opacity: .55; transition: opacity .28s var(--ease), color .28s; }
+.app--link:hover .app__go { opacity: 1; color: var(--accent); }
 .app h3 { font-size: .89rem; font-weight: 600; letter-spacing: -.02em; }
 .app p { margin: .1rem 0 0; font-family: var(--mono); font-size: .68rem; color: var(--text-3); }
 
